@@ -2002,12 +2002,30 @@
     <element xsi:type="archimate:BusinessActor" name="Desk Enterprise Data Management" id="id-243d3b4a94004abeaf49b7d3771f714a"/>
   </folder>
   <folder name="Application" id="id-1d0b433baf0e4b0b91c6d6ee77ce356c" type="application">
-    <element xsi:type="archimate:DataObject" name="DAT-007 Data Calon Debitur BRI" id="id-2fc89f2ed1b2408690160bc9274e5259"/>
-    <element xsi:type="archimate:DataObject" name="DAT-001 Data Agen/Merchant" id="id-b8ee0daf846748c0aa9f09b9dcf0a988"/>
-    <element xsi:type="archimate:DataObject" name="DAT-002 Data Hasil Credit Scoring " id="id-83a99c4e3010491f8ab59a55c2d24848"/>
-    <element xsi:type="archimate:DataObject" name="DAT-003 Data Whitelist Agen BRILink" id="id-2d821755b27447928b99fc5b03f0bd24"/>
-    <element xsi:type="archimate:DataObject" name="DAT-004 Data Whitelist Lee Way Agen BRILink LKN" id="id-a77e67e6243b4e0f8e93f28763d46db9"/>
-    <element xsi:type="archimate:DataObject" name="DAT-005 Data Whitelist Lee Way Agen BRILink Non LKN" id="id-4450d055578246819f468fb3ab09488a"/>
+    <folder name="Data Object" id="id-c2075904f55c4b6a903b822371426801">
+      <element xsi:type="archimate:DataObject" name="DAT-001 Data Agen/Merchant" id="id-b8ee0daf846748c0aa9f09b9dcf0a988"/>
+      <element xsi:type="archimate:DataObject" name="DAT-002 Data Hasil Credit Scoring " id="id-83a99c4e3010491f8ab59a55c2d24848"/>
+      <element xsi:type="archimate:DataObject" name="DAT-003 Data Whitelist Agen BRILink" id="id-2d821755b27447928b99fc5b03f0bd24"/>
+      <element xsi:type="archimate:DataObject" name="DAT-004 Data Whitelist Lee Way Agen BRILink LKN" id="id-a77e67e6243b4e0f8e93f28763d46db9"/>
+      <element xsi:type="archimate:DataObject" name="DAT-005 Data Whitelist Lee Way Agen BRILink Non LKN" id="id-4450d055578246819f468fb3ab09488a"/>
+      <element xsi:type="archimate:DataObject" name="DAT-007 Data Calon Debitur BRI" id="id-2fc89f2ed1b2408690160bc9274e5259"/>
+    </folder>
+    <element xsi:type="archimate:ApplicationComponent" name="APP-001 Pinang Dana Talangan" id="id-af4011348d4543c991c99e7305258a5f"/>
+    <element xsi:type="archimate:ApplicationComponent" name="APP-002 Core Banking System (Rayanet)" id="id-75cc1ab4f9ea4808bde68112a17b2219"/>
+    <element xsi:type="archimate:ApplicationComponent" name="APP-003 Dashboard Operasional Pinang " id="id-763a0571c2b1421987a83a5b0d9da85e"/>
+    <element xsi:type="archimate:ApplicationComponent" name="APP-004 Dashboard Pinang Dana Talangan" id="id-da24829c22c74f2d9a4d176ed23b9a6d"/>
+    <element xsi:type="archimate:ApplicationComponent" name="APP-005 Claudera Machine Learning BRI" id="id-6bcf7d8c03ec4ace86e93f3af72f1493"/>
+    <element xsi:type="archimate:ApplicationComponent" name="APP-006 Cash Management System BRI" id="id-3c2530bf0e374ec68208c3a91278cb61"/>
+    <element xsi:type="archimate:ApplicationComponent" name="APP-007 Rayapos" id="id-28c2fdadb21844b99892197d52f1bac6"/>
+    <element xsi:type="archimate:ApplicationComponent" name="APP-008 RAYASIM" id="id-6b385466f19c4297b7dbfe6f587fb8c4"/>
+    <element xsi:type="archimate:ApplicationComponent" name="APP-009 Raya Force " id="id-293935d607c44ea0adbb9870dcfa3bc3"/>
+    <element xsi:type="archimate:ApplicationComponent" name="APP-010 JIRA" id="id-c44a4699b51a4e608e203b5386fefb6e"/>
+    <element xsi:type="archimate:ApplicationComponent" name="APP-011 VIDA" id="id-a1d0f1a8d91b424b84d5c90cd10d6fad"/>
+    <element xsi:type="archimate:ApplicationComponent" name="APP-012 PRIVY" id="id-0c99dfd0cfb84dc49b2f869cbc376a0f"/>
+    <element xsi:type="archimate:ApplicationComponent" name="APP-013 Whatsapp" id="id-56c12a32bcbf43faa66c2eb002462c25"/>
+    <element xsi:type="archimate:ApplicationComponent" name="APP-014 Email" id="id-2d7ef5669b204f00a4531d4cde1f352f"/>
+    <element xsi:type="archimate:ApplicationComponent" name="APP-015 SMS" id="id-d202804d010947d0953c2dc060b2897a"/>
+    <element xsi:type="archimate:ApplicationInterface" name="AI-001 Rayanet Core Banking API" id="id-525a3b1662b842dd816f85e0f0cf6e9b"/>
   </folder>
   <folder name="Technology &amp; Physical" id="id-0004ea60594b49b59c4a7b7ed2d9740a" type="technology"/>
   <folder name="Motivation" id="id-b496a8d99312435faff6416419d72190" type="motivation"/>
