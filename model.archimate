@@ -1978,15 +1978,25 @@
         <property key="PDT Involvement" value="No direct BP reference in current PDT catalog"/>
         <property key="Notes / Change Basis" value="Jabatan dimodelkan sebagai Business Role; relationship ke unit adalah reporting association, bukan composition."/>
       </element>
+      <element xsi:type="archimate:BusinessActor" name="Desk Enterprise Data Management" id="id-243d3b4a94004abeaf49b7d3771f714a"/>
     </folder>
     <folder name="2. Business Process" id="id-4da53d8df8c342438ca6566517804693">
       <element xsi:type="archimate:BusinessProcess" name="BP-003 Akuisisi Calon Mitra/Partner" id="id-232e6bcd2dec474695592f9dcdb5f032"/>
       <element xsi:type="archimate:BusinessProcess" name="BP-004 Analisis &amp; Putusan Memorandum Analisis Uji Kelayakan (MAUK) Partner" id="id-afa722af508f49d89d24a4ea5c1797e5"/>
       <element xsi:type="archimate:BusinessProcess" name="BP-006 Onboarding Calon Debitur" id="id-4e20f9e4887a4e6d9e5818f0c1f4a2c7"/>
+      <element xsi:type="archimate:BusinessProcess" name="BP-007 Proses Whitelist - Partnership BRILink" id="id-0b5c4862f7bb4f20b03e2c59fcd20727"/>
     </folder>
     <folder name="3. Business Service" id="id-cf8e6ce58817431ea35ea91bf7c24fcf">
       <element xsi:type="archimate:BusinessService" name="BS-001 Layanan Pengelolaan Kemitraan" id="id-486fc25abcf04aa780ffdb28ff192f77"/>
       <element xsi:type="archimate:BusinessService" name="BS-002 Layanan Onboarding Debitur" id="id-b98eeaa2fe9842e69b98ee67b34db0b5"/>
+      <element xsi:type="archimate:BusinessService" name="BS-003 Layanan Pengelolaan Kelayakan Debitur " id="id-10b56ba0717f4f418784dfbc2357b309"/>
+      <element xsi:type="archimate:BusinessService" name="BS-004 Layanan Pengajuan dan Persetujuan Pinjaman" id="id-6414c07a9c8c4388a594c96f50098f58"/>
+      <element xsi:type="archimate:BusinessService" name="BS-005 Layanan Pencairan Pinjaman" id="id-09b1bcda109a458c80de0215a580e3c0"/>
+      <element xsi:type="archimate:BusinessService" name="BS-006 Layanan Pembayaran dan Pelunasan Pinjaman" id="id-eed74eca31fd4686a94ff05616c4c7a0"/>
+      <element xsi:type="archimate:BusinessService" name="BS-007 Layanan Monitoring dan Pengelolaan Kredit" id="id-f401f08281844e20a073c9c57fbdb3d7"/>
+      <element xsi:type="archimate:BusinessService" name="BS-008 Layanan Pengelolaan Asuransi Kredit" id="id-9300d964c6de4d25af69c9db785fdcef"/>
+      <element xsi:type="archimate:BusinessService" name="BS-009 Layanan Pengelolaan Kredit Bermasalah" id="id-018dade3ead54ec4b0035e268658e91a"/>
+      <element xsi:type="archimate:BusinessService" name="BS-010 Layanan Pengelolaan Biaya Operasional" id="id-4d85b3f87143439caf52bb189dd0f6e8"/>
     </folder>
     <folder name="4. Business Object" id="id-c8e61585fcbe48869e5698525b3e93e1">
       <element xsi:type="archimate:BusinessObject" name="DAT-011 Laporan Kunjungan Nasabah (LKN)" id="id-fea4156554f546aeb06ea872d835406b"/>
@@ -1996,10 +2006,10 @@
       <element xsi:type="archimate:BusinessObject" name="DAT-015 Surat Pemberitahuan Penolakan Kerjasama" id="id-b6c773570a064b4c9a245208de22cc8e"/>
       <element xsi:type="archimate:BusinessObject" name="DAT-016 Surat Penawaran Kerjasama Kemitraan (SPKK)" id="id-c1ff00886ffd4711ba5d06f68ca18803"/>
       <element xsi:type="archimate:BusinessObject" name="DAT-017 Dokumen Perjajian Kerjasama (Partner)" id="id-07d20893a4944dc0815be976351e2729"/>
+      <element xsi:type="archimate:BusinessObject" name="DAT-018 Tiket Pengelolaan Data" id="id-0e163d62eef84d358866d692bd3325b5"/>
+      <element xsi:type="archimate:BusinessObject" name="DAT-010 Laporan Validasi" id="id-ff3a65be648a49758b0571548aab5a8a"/>
+      <element xsi:type="archimate:BusinessObject" name="DAT-019 Dokumen Pengajuan Pencairan" id="id-26df66e57e8046dbb270f54dae058a53"/>
     </folder>
-    <element xsi:type="archimate:BusinessService" name="BS-003 Layanan Pengelolaan Kelayakan Debitur " id="id-10b56ba0717f4f418784dfbc2357b309"/>
-    <element xsi:type="archimate:BusinessProcess" name="BP-007 Proses Whitelist - Partnership BRILink" id="id-0b5c4862f7bb4f20b03e2c59fcd20727"/>
-    <element xsi:type="archimate:BusinessActor" name="Desk Enterprise Data Management" id="id-243d3b4a94004abeaf49b7d3771f714a"/>
   </folder>
   <folder name="Application" id="id-1d0b433baf0e4b0b91c6d6ee77ce356c" type="application">
     <folder name="Data Object" id="id-c2075904f55c4b6a903b822371426801">
@@ -2009,23 +2019,32 @@
       <element xsi:type="archimate:DataObject" name="DAT-004 Data Whitelist Lee Way Agen BRILink LKN" id="id-a77e67e6243b4e0f8e93f28763d46db9"/>
       <element xsi:type="archimate:DataObject" name="DAT-005 Data Whitelist Lee Way Agen BRILink Non LKN" id="id-4450d055578246819f468fb3ab09488a"/>
       <element xsi:type="archimate:DataObject" name="DAT-007 Data Calon Debitur BRI" id="id-2fc89f2ed1b2408690160bc9274e5259"/>
+      <element xsi:type="archimate:DataObject" name="DAT-006 Data Whitelist Agen Pegadaian" id="id-a2ec051c23314a5e9ecde1123f660767"/>
+      <element xsi:type="archimate:DataObject" name="DAT-008 Data Calon Debitur PDT" id="id-a490d683990448a69a3c4265b4852028"/>
+      <element xsi:type="archimate:DataObject" name="DAT-009 Data Debitur" id="id-ef991f78e5824ac6b0cc30128d25b70e"/>
+      <element xsi:type="archimate:DataObject" name="DAT-020 Data Pencairan Pinjaman" id="id-ba5dc43118a34b51a753d684939c529d"/>
+      <element xsi:type="archimate:DataObject" name="DAT-021 Data Pembayaran Pinjaman" id="id-a73081be96ce476fa14b85baac6586ee"/>
     </folder>
-    <element xsi:type="archimate:ApplicationComponent" name="APP-001 Pinang Dana Talangan" id="id-af4011348d4543c991c99e7305258a5f"/>
-    <element xsi:type="archimate:ApplicationComponent" name="APP-002 Core Banking System (Rayanet)" id="id-75cc1ab4f9ea4808bde68112a17b2219"/>
-    <element xsi:type="archimate:ApplicationComponent" name="APP-003 Dashboard Operasional Pinang " id="id-763a0571c2b1421987a83a5b0d9da85e"/>
-    <element xsi:type="archimate:ApplicationComponent" name="APP-004 Dashboard Pinang Dana Talangan" id="id-da24829c22c74f2d9a4d176ed23b9a6d"/>
-    <element xsi:type="archimate:ApplicationComponent" name="APP-005 Claudera Machine Learning BRI" id="id-6bcf7d8c03ec4ace86e93f3af72f1493"/>
-    <element xsi:type="archimate:ApplicationComponent" name="APP-006 Cash Management System BRI" id="id-3c2530bf0e374ec68208c3a91278cb61"/>
-    <element xsi:type="archimate:ApplicationComponent" name="APP-007 Rayapos" id="id-28c2fdadb21844b99892197d52f1bac6"/>
-    <element xsi:type="archimate:ApplicationComponent" name="APP-008 RAYASIM" id="id-6b385466f19c4297b7dbfe6f587fb8c4"/>
-    <element xsi:type="archimate:ApplicationComponent" name="APP-009 Raya Force " id="id-293935d607c44ea0adbb9870dcfa3bc3"/>
-    <element xsi:type="archimate:ApplicationComponent" name="APP-010 JIRA" id="id-c44a4699b51a4e608e203b5386fefb6e"/>
-    <element xsi:type="archimate:ApplicationComponent" name="APP-011 VIDA" id="id-a1d0f1a8d91b424b84d5c90cd10d6fad"/>
-    <element xsi:type="archimate:ApplicationComponent" name="APP-012 PRIVY" id="id-0c99dfd0cfb84dc49b2f869cbc376a0f"/>
-    <element xsi:type="archimate:ApplicationComponent" name="APP-013 Whatsapp" id="id-56c12a32bcbf43faa66c2eb002462c25"/>
-    <element xsi:type="archimate:ApplicationComponent" name="APP-014 Email" id="id-2d7ef5669b204f00a4531d4cde1f352f"/>
-    <element xsi:type="archimate:ApplicationComponent" name="APP-015 SMS" id="id-d202804d010947d0953c2dc060b2897a"/>
-    <element xsi:type="archimate:ApplicationInterface" name="AI-001 Rayanet Core Banking API" id="id-525a3b1662b842dd816f85e0f0cf6e9b"/>
+    <folder name="Application Component" id="id-cdb70d0e7e6048b18f570cc6131725de">
+      <element xsi:type="archimate:ApplicationComponent" name="APP-001 Pinang Dana Talangan" id="id-af4011348d4543c991c99e7305258a5f"/>
+      <element xsi:type="archimate:ApplicationComponent" name="APP-002 Core Banking System (Rayanet)" id="id-75cc1ab4f9ea4808bde68112a17b2219"/>
+      <element xsi:type="archimate:ApplicationComponent" name="APP-003 Dashboard Operasional Pinang " id="id-763a0571c2b1421987a83a5b0d9da85e"/>
+      <element xsi:type="archimate:ApplicationComponent" name="APP-004 Dashboard Pinang Dana Talangan" id="id-da24829c22c74f2d9a4d176ed23b9a6d"/>
+      <element xsi:type="archimate:ApplicationComponent" name="APP-005 Claudera Machine Learning BRI" id="id-6bcf7d8c03ec4ace86e93f3af72f1493"/>
+      <element xsi:type="archimate:ApplicationComponent" name="APP-006 Cash Management System BRI" id="id-3c2530bf0e374ec68208c3a91278cb61"/>
+      <element xsi:type="archimate:ApplicationComponent" name="APP-007 Rayapos" id="id-28c2fdadb21844b99892197d52f1bac6"/>
+      <element xsi:type="archimate:ApplicationComponent" name="APP-008 RAYASIM" id="id-6b385466f19c4297b7dbfe6f587fb8c4"/>
+      <element xsi:type="archimate:ApplicationComponent" name="APP-009 Raya Force " id="id-293935d607c44ea0adbb9870dcfa3bc3"/>
+      <element xsi:type="archimate:ApplicationComponent" name="APP-010 JIRA" id="id-c44a4699b51a4e608e203b5386fefb6e"/>
+      <element xsi:type="archimate:ApplicationComponent" name="APP-011 VIDA" id="id-a1d0f1a8d91b424b84d5c90cd10d6fad"/>
+      <element xsi:type="archimate:ApplicationComponent" name="APP-012 PRIVY" id="id-0c99dfd0cfb84dc49b2f869cbc376a0f"/>
+      <element xsi:type="archimate:ApplicationComponent" name="APP-013 Whatsapp" id="id-56c12a32bcbf43faa66c2eb002462c25"/>
+      <element xsi:type="archimate:ApplicationComponent" name="APP-014 Email" id="id-2d7ef5669b204f00a4531d4cde1f352f"/>
+      <element xsi:type="archimate:ApplicationComponent" name="APP-015 SMS" id="id-d202804d010947d0953c2dc060b2897a"/>
+    </folder>
+    <folder name="Application Interface" id="id-5ca004accdf740b18590688fd954505c">
+      <element xsi:type="archimate:ApplicationInterface" name="AI-001 Rayanet Core Banking API" id="id-525a3b1662b842dd816f85e0f0cf6e9b"/>
+    </folder>
   </folder>
   <folder name="Technology &amp; Physical" id="id-0004ea60594b49b59c4a7b7ed2d9740a" type="technology"/>
   <folder name="Motivation" id="id-b496a8d99312435faff6416419d72190" type="motivation"/>
@@ -2772,7 +2791,7 @@
       </element>
       <element xsi:type="archimate:ArchimateDiagramModel" name="PDT - BP-007 - End to End " id="id-bacbe5023c4743b9a92bcc0ac0038929">
         <child xsi:type="archimate:Group" id="id-4598d7d5bd65429a8687e0ab760fd379" name="Data Layer" textAlignment="1">
-          <bounds x="66" y="384" width="906" height="132"/>
+          <bounds x="66" y="384" width="1039" height="132"/>
           <child xsi:type="archimate:DiagramObject" id="id-ec7fb6da2d244bc39027aa611c3835cb" archimateElement="id-b8ee0daf846748c0aa9f09b9dcf0a988">
             <bounds x="24" y="36" width="131" height="71"/>
           </child>
@@ -2788,9 +2807,15 @@
           <child xsi:type="archimate:DiagramObject" id="id-8975607f65f74170b60dc191156d6aeb" archimateElement="id-4450d055578246819f468fb3ab09488a">
             <bounds x="600" y="36" width="131" height="71"/>
           </child>
+          <child xsi:type="archimate:DiagramObject" id="id-7708a14b197a455f8839ea852fcb70e4" archimateElement="id-ff3a65be648a49758b0571548aab5a8a">
+            <bounds x="744" y="36" width="131" height="71"/>
+          </child>
+          <child xsi:type="archimate:DiagramObject" id="id-9dfe3d32601d40e196f80810b477acab" archimateElement="id-0e163d62eef84d358866d692bd3325b5">
+            <bounds x="888" y="36" width="131" height="71"/>
+          </child>
         </child>
         <child xsi:type="archimate:Group" id="id-d4dc7357a4374026a20cc2ccae2a259b" name="Business Layer" textAlignment="1">
-          <bounds x="66" y="60" width="905" height="301"/>
+          <bounds x="66" y="60" width="1039" height="301"/>
           <child xsi:type="archimate:DiagramObject" id="id-4d3a416ad96c4d5eafc8671af37f2e56" archimateElement="bract014">
             <bounds x="46" y="96" width="120" height="55"/>
             <sourceConnection xsi:type="archimate:Connection" id="id-73b1256b53e74a7e8a5089aebd207640" source="id-4d3a416ad96c4d5eafc8671af37f2e56" target="id-e81698cb09354e62b1d598d19aeb0781" archimateRelationship="id-a6e34d7dadc14af1a3909df7840c6de1">
@@ -2828,10 +2853,10 @@
           </child>
         </child>
         <child xsi:type="archimate:Group" id="id-c87c62e8214b4f248df359ac3d3a5681" name="Application Layer" textAlignment="1">
-          <bounds x="66" y="540" width="606" height="132"/>
+          <bounds x="66" y="540" width="1039" height="132"/>
         </child>
         <child xsi:type="archimate:Group" id="id-62c1905f3b0548358dc542a3ce34552b" name="Technology Layer" textAlignment="1">
-          <bounds x="66" y="696" width="606" height="132"/>
+          <bounds x="66" y="696" width="905" height="132"/>
         </child>
       </element>
     </folder>
